@@ -2,17 +2,17 @@
   "MRVL": {
     "earnings_et": "2026-12-01 16:00",
     "expiry": "2026-12-04",
-    "strike": 141.0,
-    "price": 140.54,
-    "implied_move_pct": 13.52,
-    "atm_iv_pct": 122.3
+    "strike": 145.0,
+    "price": 144.93,
+    "implied_move_pct": 10.76,
+    "atm_iv_pct": 128.9
   },
   "MU": {
     "earnings_et": "2026-12-17 16:00",
     "expiry": "2026-12-18",
-    "strike": 645.0,
-    "price": 646.95,
-    "implied_move_pct": 17.92,
-    "atm_iv_pct": 94.0
+    "strike": 690.0,
+    "price": 690.46,
+    "implied_move_pct": 15.3,
+    "atm_iv_pct": 86.5
   }
 }
