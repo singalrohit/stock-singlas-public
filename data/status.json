@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-01T03:47:28+00:00",
+  "run_utc": "2026-12-01T09:24:18+00:00",
   "sections": {
     "latest_metrics": {
       "tickers": 23
@@ -33,7 +33,7 @@
     },
     "universe_snapshot": "skipped (runs on Friday pre-market runs)",
     "snapshot": {
-      "file": "2026-11-30_post"
+      "file": "2026-12-01_pre"
     }
   },
   "failed": [],
