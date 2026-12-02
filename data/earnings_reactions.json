@@ -419,7 +419,7 @@
       "beat_rate_pct": 85.0,
       "up_d1_after_beat_pct": 53.0,
       "fade_rate_pct": 30.0,
-      "avg_d20_after_up_d1_pct": 11.77,
+      "avg_d20_after_up_d1_pct": 11.69,
       "avg_d20_after_down_d1_pct": -1.9
     },
     "events": [
@@ -612,7 +612,7 @@
         "gap_pct": 0.28,
         "d1_pct": 1.01,
         "d5_pct": 6.47,
-        "d20_pct": -4.98,
+        "d20_pct": -5.71,
         "smh_d1_pct": -2.75
       }
     ]
@@ -826,7 +826,7 @@
   "MRVL": {
     "summary": {
       "n": 21,
-      "avg_abs_d1_pct": 10.78,
+      "avg_abs_d1_pct": 10.79,
       "pct_up_d1": 38.0,
       "beat_rate_pct": 81.0,
       "up_d1_after_beat_pct": 47.0,
@@ -1022,10 +1022,10 @@
         "eps_actual": 1.11,
         "surprise_pct": 0.82,
         "gap_pct": -5.89,
-        "d1_pct": -2.06,
+        "d1_pct": -2.28,
         "d5_pct": null,
         "d20_pct": null,
-        "smh_d1_pct": -2.46
+        "smh_d1_pct": -2.76
       }
     ]
   },
