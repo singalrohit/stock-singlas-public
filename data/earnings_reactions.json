@@ -612,7 +612,7 @@
         "gap_pct": 0.28,
         "d1_pct": 1.01,
         "d5_pct": 6.47,
-        "d20_pct": -5.07,
+        "d20_pct": -5.13,
         "smh_d1_pct": -2.75
       }
     ]
@@ -826,7 +826,7 @@
   "MRVL": {
     "summary": {
       "n": 21,
-      "avg_abs_d1_pct": 10.76,
+      "avg_abs_d1_pct": 10.75,
       "pct_up_d1": 38.0,
       "beat_rate_pct": 81.0,
       "up_d1_after_beat_pct": 47.0,
@@ -1022,10 +1022,10 @@
         "eps_actual": 1.11,
         "surprise_pct": 0.82,
         "gap_pct": -5.89,
-        "d1_pct": -1.64,
+        "d1_pct": -1.32,
         "d5_pct": null,
         "d20_pct": null,
-        "smh_d1_pct": -2.13
+        "smh_d1_pct": -2.22
       }
     ]
   },
