@@ -1,12 +1,12 @@
 {
-  "run_utc": "2026-12-01T10:20:18+00:00",
+  "run_utc": "2026-12-02T09:25:01+00:00",
   "sections": {
     "latest_metrics": {
       "tickers": 23
     },
     "earnings": {
       "tickers_with_history": 15,
-      "upcoming_events": 16
+      "upcoming_events": 15
     },
     "fomc": {
       "tickers": 23,
@@ -19,10 +19,10 @@
       "tickers": 17
     },
     "implied_moves": {
-      "tickers": 2
+      "tickers": 1
     },
     "regime": {
-      "label": "risk-off"
+      "label": "mixed"
     },
     "risk": "skipped (no holdings.csv: portfolio risk is computed privately)",
     "track_record": {
@@ -33,7 +33,7 @@
     },
     "universe_snapshot": "skipped (runs on Friday pre-market runs)",
     "snapshot": {
-      "file": "2026-12-01_pre"
+      "file": "2026-12-02_pre"
     }
   },
   "failed": [],

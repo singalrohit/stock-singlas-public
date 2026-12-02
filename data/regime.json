@@ -1,26 +1,26 @@
 {
   "SPY": {
-    "above_200d": false,
+    "above_200d": true,
     "above_50d": false,
-    "ret_1m": -4.74
+    "ret_1m": -2.21
   },
   "QQQ": {
     "above_200d": false,
     "above_50d": false,
-    "ret_1m": -7.99
+    "ret_1m": -2.97
   },
   "SMH": {
     "above_200d": false,
     "above_50d": false,
-    "ret_1m": -20.02
+    "ret_1m": -10.6
   },
   "VIX": {
-    "level": 21.1,
-    "pctile_1y": 83.0
+    "level": 19.7,
+    "pctile_1y": 77.0
   },
   "US10Y": {
-    "level": 4.92,
-    "chg_1m_bp": -7.0
+    "level": 5.05,
+    "chg_1m_bp": 12.0
   },
-  "label": "risk-off"
+  "label": "mixed"
 }
