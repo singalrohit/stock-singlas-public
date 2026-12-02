@@ -1,12 +1,12 @@
 {
-  "run_utc": "2026-12-02T09:25:01+00:00",
+  "run_utc": "2026-12-02T10:44:13+00:00",
   "sections": {
     "latest_metrics": {
       "tickers": 23
     },
     "earnings": {
       "tickers_with_history": 15,
-      "upcoming_events": 15
+      "upcoming_events": 16
     },
     "fomc": {
       "tickers": 23,
