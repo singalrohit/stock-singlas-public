@@ -4,7 +4,7 @@
     "expiry": "2026-12-18",
     "strike": 760.0,
     "price": 761.1,
-    "implied_move_pct": 14.0,
-    "atm_iv_pct": 83.9
+    "implied_move_pct": 14.15,
+    "atm_iv_pct": 84.9
   }
 }
