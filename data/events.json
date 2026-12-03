@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-02T17:10:59+00:00",
+  "generated_utc": "2026-12-03T13:50:09+00:00",
   "note": "Earnings times come from Yahoo and can shift; confirm on the company IR page. Macro releases (CPI, jobs, PCE) are not listed here: check the BLS/BEA calendars.",
   "upcoming": [
     {
@@ -111,7 +111,7 @@
       "type": "earnings",
       "datetime_et": "2027-03-04 16:00",
       "timing": "AMC",
-      "eps_estimate": 1.37
+      "eps_estimate": 1.47
     }
   ]
 }
