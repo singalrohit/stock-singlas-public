@@ -1430,9 +1430,9 @@
       {
         "date": "2026-11-17",
         "timing": "AMC",
-        "eps_est": 2.47,
+        "eps_est": 2.48,
         "eps_actual": 2.68,
-        "surprise_pct": 8.36,
+        "surprise_pct": 8.27,
         "gap_pct": 2.4,
         "d1_pct": -2.89,
         "d5_pct": -0.05,
