@@ -5,6 +5,6 @@
     "strike": 680.0,
     "price": 678.12,
     "implied_move_pct": 14.86,
-    "atm_iv_pct": 107.3
+    "atm_iv_pct": 0.2
   }
 }
