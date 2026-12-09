@@ -181,14 +181,14 @@
   },
   "S63.SI": {
     "as_of": "2026-12-09",
-    "close": 8.99,
+    "close": 8.97,
     "prev_close": 9.01,
-    "change_pct": -0.22,
-    "volume": 1295200,
+    "change_pct": -0.44,
+    "volume": 1310500,
     "high_52w": 11.63,
     "low_52w": 8.07,
-    "extended_price": 8.99,
-    "extended_time_et": "2026-12-08 22:59",
+    "extended_price": 8.97,
+    "extended_time_et": "2026-12-08 23:58",
     "extended_change_pct": 0.0
   },
   "V": {
