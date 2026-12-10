@@ -181,14 +181,14 @@
   },
   "S63.SI": {
     "as_of": "2026-12-10",
-    "close": 9.05,
+    "close": 9.04,
     "prev_close": 8.99,
-    "change_pct": 0.67,
-    "volume": 726500,
+    "change_pct": 0.56,
+    "volume": 1374700,
     "high_52w": 11.63,
     "low_52w": 8.07,
-    "extended_price": 9.05,
-    "extended_time_et": "2026-12-09 22:53",
+    "extended_price": 9.04,
+    "extended_time_et": "2026-12-10 03:41",
     "extended_change_pct": 0.0
   },
   "V": {
@@ -252,15 +252,15 @@
     "extended_change_pct": -0.27
   },
   "^VIX": {
-    "as_of": "2026-12-09",
-    "close": 20.73,
-    "prev_close": 21.83,
-    "change_pct": -5.04,
+    "as_of": "2026-12-10",
+    "close": 21.96,
+    "prev_close": 20.73,
+    "change_pct": 5.93,
     "volume": 0,
     "high_52w": 40.03,
     "low_52w": 13.38,
-    "extended_price": 20.73,
-    "extended_time_et": "2026-12-09 16:15",
+    "extended_price": 21.96,
+    "extended_time_et": "2026-12-10 03:36",
     "extended_change_pct": 0.0
   },
   "^TNX": {

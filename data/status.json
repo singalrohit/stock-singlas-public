@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-10T04:04:31+00:00",
+  "run_utc": "2026-12-10T08:51:24+00:00",
   "sections": {
     "latest_metrics": {
       "tickers": 23
@@ -10,7 +10,7 @@
     },
     "fomc": {
       "tickers": 23,
-      "past_meetings": 39
+      "past_meetings": 40
     },
     "screen": {
       "scored": 144
@@ -33,7 +33,7 @@
     },
     "universe_snapshot": "skipped (runs on Friday pre-market runs)",
     "snapshot": {
-      "file": "2026-12-09_post"
+      "file": "2026-12-10_pre"
     }
   },
   "failed": [],
