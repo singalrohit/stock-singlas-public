@@ -15,12 +15,12 @@
     "ret_1m": -8.85
   },
   "VIX": {
-    "level": 21.8,
-    "pctile_1y": 84.0
+    "level": 20.7,
+    "pctile_1y": 80.0
   },
   "US10Y": {
-    "level": 5.0,
-    "chg_1m_bp": 14.0
+    "level": 4.94,
+    "chg_1m_bp": 7.0
   },
   "label": "risk-off"
 }

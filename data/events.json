@@ -1,13 +1,7 @@
 {
-  "generated_utc": "2026-12-09T06:19:07+00:00",
+  "generated_utc": "2026-12-10T01:44:03+00:00",
   "note": "Earnings times come from Yahoo and can shift; confirm on the company IR page. Macro releases (CPI, jobs, PCE) are not listed here: check the BLS/BEA calendars.",
   "upcoming": [
-    {
-      "ticker": "MACRO",
-      "type": "FOMC decision",
-      "datetime_et": "2026-12-09 14:00",
-      "note": "Statement 14:00 ET, press conference 14:30 ET"
-    },
     {
       "ticker": "MU",
       "type": "earnings",
