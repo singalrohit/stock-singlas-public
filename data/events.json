@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-10T10:06:54+00:00",
+  "generated_utc": "2026-12-11T04:44:54+00:00",
   "note": "Earnings times come from Yahoo and can shift; confirm on the company IR page. Macro releases (CPI, jobs, PCE) are not listed here: check the BLS/BEA calendars.",
   "upcoming": [
     {
@@ -7,7 +7,7 @@
       "type": "earnings",
       "datetime_et": "2026-12-17 16:00",
       "timing": "AMC",
-      "eps_estimate": 38.26
+      "eps_estimate": 38.28
     },
     {
       "ticker": "TSM",
@@ -35,7 +35,7 @@
       "type": "earnings",
       "datetime_et": "2027-01-27 16:00",
       "timing": "AMC",
-      "eps_estimate": 8.9
+      "eps_estimate": 8.95
     },
     {
       "ticker": "AAPL",
@@ -63,7 +63,7 @@
       "type": "earnings",
       "datetime_et": "2027-02-09 16:00",
       "timing": "AMC",
-      "eps_estimate": 0.41
+      "eps_estimate": 0.4
     },
     {
       "ticker": "SNDK",
