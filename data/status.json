@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-11T05:46:59+00:00",
+  "run_utc": "2026-12-11T06:09:29+00:00",
   "sections": {
     "latest_metrics": {
       "tickers": 23
@@ -33,7 +33,7 @@
     },
     "universe_snapshot": {
       "tickers": 144,
-      "seconds": 31
+      "seconds": 28
     },
     "snapshot": {
       "file": "2026-12-11_pre"
