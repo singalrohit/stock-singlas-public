@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-12T06:09:02+00:00",
+  "generated_utc": "2026-12-12T06:30:31+00:00",
   "universe_size": 144,
   "scored": 144,
   "method": "Two stages. momentum_score 0-100: 30% 12-1 momentum, 20% 6m return, 15% 3m relative strength vs SPY, 20% trend, 15% closeness to 52w high. The 40 best are enriched with fundamentals; composite_score = 40% momentum + 30% quality (margins, ROE, FCF, leverage, growth, revisions) + 20% EPS revisions (next FY, 30d) + 10% valuation (forward P/E). passes_quality_bar = quality>=70, FCF>0, revisions not falling, trend intact, market cap >= 10bn. Still verify news and earnings before any buy.",
@@ -312,7 +312,7 @@
       "debt_to_equity": 27.008,
       "beta": 1.228,
       "analyst_target_mean": 208.3795,
-      "analyst_rec_mean_1buy_5sell": 1.8636,
+      "analyst_rec_mean_1buy_5sell": 1.8409,
       "n_analysts": 40,
       "eps_fy0_rev_30d_pct": 0.5,
       "eps_fy0_rev_90d_pct": 5.03,
