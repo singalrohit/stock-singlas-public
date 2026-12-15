@@ -2,17 +2,17 @@
   "SPY": {
     "above_200d": false,
     "above_50d": false,
-    "ret_1m": -7.77
+    "ret_1m": -7.89
   },
   "QQQ": {
     "above_200d": false,
     "above_50d": false,
-    "ret_1m": -6.89
+    "ret_1m": -6.92
   },
   "SMH": {
     "above_200d": false,
     "above_50d": false,
-    "ret_1m": -14.75
+    "ret_1m": -14.64
   },
   "VIX": {
     "level": 25.2,
@@ -20,7 +20,7 @@
   },
   "US10Y": {
     "level": 4.86,
-    "chg_1m_bp": -30.0
+    "chg_1m_bp": -29.0
   },
   "label": "risk-off"
 }
