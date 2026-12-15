@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-12T11:39:33+00:00",
+  "run_utc": "2026-12-15T08:56:12+00:00",
   "sections": {
     "latest_metrics": {
       "tickers": 23
@@ -19,7 +19,7 @@
       "tickers": 17
     },
     "implied_moves": {
-      "tickers": 1
+      "tickers": 0
     },
     "regime": {
       "label": "risk-off"
@@ -33,7 +33,7 @@
     },
     "universe_snapshot": "skipped (runs on Friday pre-market runs)",
     "snapshot": {
-      "file": "2026-12-12_pre"
+      "file": "2026-12-15_pre"
     }
   },
   "failed": [],
