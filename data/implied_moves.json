@@ -2,9 +2,9 @@
   "MU": {
     "earnings_et": "2026-12-17 16:00",
     "expiry": "2026-12-18",
-    "strike": 740.0,
-    "price": 739.65,
-    "implied_move_pct": 9.39,
-    "atm_iv_pct": 0.8
+    "strike": 805.0,
+    "price": 803.72,
+    "implied_move_pct": 8.05,
+    "atm_iv_pct": 111.2
   }
 }
