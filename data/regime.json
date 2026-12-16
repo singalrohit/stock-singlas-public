@@ -2,20 +2,20 @@
   "SPY": {
     "above_200d": false,
     "above_50d": false,
-    "ret_1m": -5.7
+    "ret_1m": -5.81
   },
   "QQQ": {
     "above_200d": false,
     "above_50d": false,
-    "ret_1m": -3.13
+    "ret_1m": -3.31
   },
   "SMH": {
     "above_200d": false,
     "above_50d": false,
-    "ret_1m": -6.01
+    "ret_1m": -6.32
   },
   "VIX": {
-    "level": 23.4,
+    "level": 23.5,
     "pctile_1y": 85.0
   },
   "US10Y": {
