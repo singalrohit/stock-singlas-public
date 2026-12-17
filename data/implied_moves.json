@@ -3,8 +3,8 @@
     "earnings_et": "2026-12-17 16:00",
     "expiry": "2026-12-18",
     "strike": 840.0,
-    "price": 838.24,
-    "implied_move_pct": 6.8,
-    "atm_iv_pct": 115.0
+    "price": 838.3,
+    "implied_move_pct": 6.83,
+    "atm_iv_pct": 115.6
   }
 }
