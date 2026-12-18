@@ -2,25 +2,25 @@
   "SPY": {
     "above_200d": false,
     "above_50d": false,
-    "ret_1m": -5.92
+    "ret_1m": -0.32
   },
   "QQQ": {
     "above_200d": false,
     "above_50d": false,
-    "ret_1m": -3.45
+    "ret_1m": 2.49
   },
   "SMH": {
     "above_200d": false,
     "above_50d": false,
-    "ret_1m": -6.41
+    "ret_1m": 1.45
   },
   "VIX": {
-    "level": 20.4,
-    "pctile_1y": 77.0
+    "level": 18.0,
+    "pctile_1y": 55.0
   },
   "US10Y": {
-    "level": 4.97,
-    "chg_1m_bp": -13.0
+    "level": 4.98,
+    "chg_1m_bp": -9.0
   },
   "label": "risk-off"
 }
