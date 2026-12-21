@@ -1031,13 +1031,13 @@
   },
   "MU": {
     "summary": {
-      "n": 21,
-      "avg_abs_d1_pct": 7.04,
-      "pct_up_d1": 43.0,
+      "n": 20,
+      "avg_abs_d1_pct": 6.87,
+      "pct_up_d1": 40.0,
       "beat_rate_pct": 90.0,
-      "up_d1_after_beat_pct": 42.0,
-      "fade_rate_pct": 35.0,
-      "avg_d20_after_up_d1_pct": 11.56,
+      "up_d1_after_beat_pct": 39.0,
+      "fade_rate_pct": 37.0,
+      "avg_d20_after_up_d1_pct": 11.79,
       "avg_d20_after_down_d1_pct": -2.45
     },
     "events": [
@@ -1227,7 +1227,7 @@
         "eps_est": 38.44,
         "eps_actual": 39.93,
         "surprise_pct": 3.87,
-        "gap_pct": -7.21,
+        "gap_pct": -7.2,
         "d1_pct": -6.22,
         "d5_pct": null,
         "d20_pct": null,
