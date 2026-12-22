@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-22T02:58:16+00:00",
+  "generated_utc": "2026-12-22T18:15:05+00:00",
   "note": "Earnings times come from Yahoo and can shift; confirm on the company IR page. Macro releases (CPI, jobs, PCE) are not listed here: check the BLS/BEA calendars.",
   "upcoming": [
     {
@@ -42,7 +42,7 @@
       "type": "earnings",
       "datetime_et": "2027-02-02 16:00",
       "timing": "AMC",
-      "eps_estimate": 2.93
+      "eps_estimate": 2.94
     },
     {
       "ticker": "QCOM",
@@ -56,7 +56,7 @@
       "type": "earnings",
       "datetime_et": "2027-02-09 16:00",
       "timing": "AMC",
-      "eps_estimate": 0.39
+      "eps_estimate": 0.38
     },
     {
       "ticker": "SNDK",
