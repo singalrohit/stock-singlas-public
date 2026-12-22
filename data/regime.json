@@ -7,19 +7,19 @@
   "QQQ": {
     "above_200d": false,
     "above_50d": false,
-    "ret_1m": 9.76
+    "ret_1m": 9.83
   },
   "SMH": {
     "above_200d": false,
     "above_50d": false,
-    "ret_1m": 10.81
+    "ret_1m": 10.99
   },
   "VIX": {
-    "level": 17.1,
-    "pctile_1y": 44.0
+    "level": 17.4,
+    "pctile_1y": 48.0
   },
   "US10Y": {
-    "level": 5.02,
+    "level": 5.01,
     "chg_1m_bp": 10.0
   },
   "label": "risk-off"
