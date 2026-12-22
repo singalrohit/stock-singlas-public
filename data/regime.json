@@ -2,17 +2,17 @@
   "SPY": {
     "above_200d": false,
     "above_50d": false,
-    "ret_1m": -0.38
+    "ret_1m": 2.18
   },
   "QQQ": {
     "above_200d": false,
-    "above_50d": false,
-    "ret_1m": 2.79
+    "above_50d": true,
+    "ret_1m": 5.11
   },
   "SMH": {
     "above_200d": false,
     "above_50d": false,
-    "ret_1m": 2.41
+    "ret_1m": 4.12
   },
   "VIX": {
     "level": 17.0,
