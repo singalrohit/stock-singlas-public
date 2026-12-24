@@ -392,21 +392,21 @@
     "rel_3m_vs_spy": 3.7
   },
   "^TNX": {
-    "close": 5.032,
-    "sma50": 4.988,
+    "close": 5.03,
+    "sma50": 4.9879,
     "sma200": 4.7026,
     "above_sma50": true,
     "above_sma200": true,
     "golden_cross": true,
-    "rsi14": 56.2,
-    "ret_1m": 2.61,
-    "ret_3m": -2.93,
-    "ret_6m": 15.1,
-    "ret_12m": 20.7,
+    "rsi14": 56.0,
+    "ret_1m": 2.57,
+    "ret_3m": -2.97,
+    "ret_6m": 15.05,
+    "ret_12m": 20.65,
     "vol20_ann_pct": 15.7,
     "daily_sigma_pct": 0.99,
-    "drawdown_from_52w_high_pct": -6.19,
-    "rel_3m_vs_smh": 23.1,
-    "rel_3m_vs_spy": 1.1
+    "drawdown_from_52w_high_pct": -6.23,
+    "rel_3m_vs_smh": 23.06,
+    "rel_3m_vs_spy": 1.06
   }
 }

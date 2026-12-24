@@ -7,9 +7,9 @@
     "volume": 12884293,
     "high_52w": 360.83,
     "low_52w": 243.42,
-    "extended_price": 345.8056,
-    "extended_time_et": "2026-12-24 14:08",
-    "extended_change_pct": 0.04
+    "extended_price": 345.755,
+    "extended_time_et": "2026-12-24 14:28",
+    "extended_change_pct": 0.02
   },
   "AMAT": {
     "as_of": "2026-12-24",
@@ -19,9 +19,9 @@
     "volume": 2464650,
     "high_52w": 739.67,
     "low_52w": 255.96,
-    "extended_price": 297.0,
-    "extended_time_et": "2026-12-24 14:09",
-    "extended_change_pct": -0.17
+    "extended_price": 297.3006,
+    "extended_time_et": "2026-12-24 14:11",
+    "extended_change_pct": -0.07
   },
   "AMD": {
     "as_of": "2026-12-24",
@@ -31,9 +31,9 @@
     "volume": 9047594,
     "high_52w": 658.52,
     "low_52w": 188.22,
-    "extended_price": 480.8,
-    "extended_time_et": "2026-12-24 14:13",
-    "extended_change_pct": -0.06
+    "extended_price": 480.5002,
+    "extended_time_et": "2026-12-24 14:25",
+    "extended_change_pct": -0.12
   },
   "DRAM": {
     "as_of": "2026-12-24",
@@ -43,9 +43,9 @@
     "volume": 9387109,
     "high_52w": 81.34,
     "low_52w": 26.14,
-    "extended_price": 40.2201,
-    "extended_time_et": "2026-12-24 14:06",
-    "extended_change_pct": -0.37
+    "extended_price": 40.23,
+    "extended_time_et": "2026-12-24 14:27",
+    "extended_change_pct": -0.35
   },
   "EWY": {
     "as_of": "2026-12-24",
@@ -79,9 +79,9 @@
     "volume": 7363623,
     "high_52w": 329.88,
     "low_52w": 70.69,
-    "extended_price": 159.96,
-    "extended_time_et": "2026-12-24 14:13",
-    "extended_change_pct": -0.4
+    "extended_price": 159.92,
+    "extended_time_et": "2026-12-24 14:29",
+    "extended_change_pct": -0.43
   },
   "MU": {
     "as_of": "2026-12-24",
@@ -91,9 +91,9 @@
     "volume": 15431417,
     "high_52w": 1255.0,
     "low_52w": 277.25,
-    "extended_price": 758.0,
-    "extended_time_et": "2026-12-24 14:13",
-    "extended_change_pct": -0.29
+    "extended_price": 757.7873,
+    "extended_time_et": "2026-12-24 14:29",
+    "extended_change_pct": -0.32
   },
   "NVDA": {
     "as_of": "2026-12-24",
@@ -103,9 +103,9 @@
     "volume": 115038005,
     "high_52w": 243.37,
     "low_52w": 118.25,
-    "extended_price": 141.04,
-    "extended_time_et": "2026-12-24 14:13",
-    "extended_change_pct": -0.56
+    "extended_price": 140.8926,
+    "extended_time_et": "2026-12-24 14:29",
+    "extended_change_pct": -0.66
   },
   "QCOM": {
     "as_of": "2026-12-24",
@@ -127,9 +127,9 @@
     "volume": 6855088,
     "high_52w": 199.87,
     "low_52w": 101.91,
-    "extended_price": 124.1,
-    "extended_time_et": "2026-12-24 14:13",
-    "extended_change_pct": -0.27
+    "extended_price": 124.1365,
+    "extended_time_et": "2026-12-24 14:27",
+    "extended_change_pct": -0.24
   },
   "SNDK": {
     "as_of": "2026-12-24",
@@ -139,9 +139,9 @@
     "volume": 51111684,
     "high_52w": 294.2987,
     "low_52w": 29.405,
-    "extended_price": 87.34,
-    "extended_time_et": "2026-12-24 14:13",
-    "extended_change_pct": -0.14
+    "extended_price": 87.35,
+    "extended_time_et": "2026-12-24 14:29",
+    "extended_change_pct": -0.13
   },
   "SPCX": {
     "as_of": "2026-12-24",
@@ -151,9 +151,9 @@
     "volume": 44070872,
     "high_52w": 225.64,
     "low_52w": 104.83,
-    "extended_price": 154.98,
-    "extended_time_et": "2026-12-24 14:13",
-    "extended_change_pct": -0.11
+    "extended_price": 154.87,
+    "extended_time_et": "2026-12-24 14:28",
+    "extended_change_pct": -0.18
   },
   "STX": {
     "as_of": "2026-12-24",
@@ -175,9 +175,9 @@
     "volume": 3896186,
     "high_52w": 487.47,
     "low_52w": 296.23,
-    "extended_price": 347.55,
-    "extended_time_et": "2026-12-24 14:11",
-    "extended_change_pct": -0.16
+    "extended_price": 347.342,
+    "extended_time_et": "2026-12-24 14:27",
+    "extended_change_pct": -0.22
   },
   "S63.SI": {
     "as_of": "2026-12-23",
@@ -199,9 +199,9 @@
     "volume": 1975453,
     "high_52w": 447.5,
     "low_52w": 293.89,
-    "extended_price": 447.87,
-    "extended_time_et": "2026-12-24 13:45",
-    "extended_change_pct": 0.1
+    "extended_price": 448.4999,
+    "extended_time_et": "2026-12-24 14:23",
+    "extended_change_pct": 0.24
   },
   "SMH": {
     "as_of": "2026-12-24",
@@ -211,9 +211,9 @@
     "volume": 4325046,
     "high_52w": 671.83,
     "low_52w": 359.86,
-    "extended_price": 447.76,
-    "extended_time_et": "2026-12-24 14:11",
-    "extended_change_pct": -0.2
+    "extended_price": 447.341,
+    "extended_time_et": "2026-12-24 14:25",
+    "extended_change_pct": -0.29
   },
   "SOXX": {
     "as_of": "2026-12-24",
@@ -223,9 +223,9 @@
     "volume": 11157083,
     "high_52w": 218.65,
     "low_52w": 100.37,
-    "extended_price": 141.29,
-    "extended_time_et": "2026-12-24 14:12",
-    "extended_change_pct": -0.33
+    "extended_price": 141.27,
+    "extended_time_et": "2026-12-24 14:28",
+    "extended_change_pct": -0.35
   },
   "SPY": {
     "as_of": "2026-12-24",
@@ -235,9 +235,9 @@
     "volume": 27672854,
     "high_52w": 781.62,
     "low_52w": 629.28,
-    "extended_price": 740.04,
-    "extended_time_et": "2026-12-24 14:13",
-    "extended_change_pct": -0.03
+    "extended_price": 739.95,
+    "extended_time_et": "2026-12-24 14:27",
+    "extended_change_pct": -0.04
   },
   "QQQ": {
     "as_of": "2026-12-24",
@@ -247,9 +247,9 @@
     "volume": 18104718,
     "high_52w": 762.86,
     "low_52w": 555.6,
-    "extended_price": 679.5,
-    "extended_time_et": "2026-12-24 14:13",
-    "extended_change_pct": -0.2
+    "extended_price": 679.8895,
+    "extended_time_et": "2026-12-24 14:28",
+    "extended_change_pct": -0.14
   },
   "^VIX": {
     "as_of": "2026-12-24",
@@ -265,14 +265,14 @@
   },
   "^TNX": {
     "as_of": "2026-12-24",
-    "close": 5.032,
+    "close": 5.03,
     "prev_close": 5.028,
-    "change_pct": 0.08,
+    "change_pct": 0.04,
     "volume": 0,
     "high_52w": 5.364,
     "low_52w": 3.956,
     "extended_price": 5.03,
-    "extended_time_et": "2026-12-24 13:58",
-    "extended_change_pct": -0.04
+    "extended_time_et": "2026-12-24 14:00",
+    "extended_change_pct": 0.0
   }
 }
