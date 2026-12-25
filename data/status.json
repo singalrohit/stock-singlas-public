@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-25T00:53:36+00:00",
+  "run_utc": "2026-12-25T01:25:17+00:00",
   "sections": {
     "latest_metrics": {
       "tickers": 23
@@ -22,7 +22,7 @@
       "tickers": 1
     },
     "regime": {
-      "label": "mixed"
+      "label": "risk-off"
     },
     "risk": "skipped (no holdings.csv: portfolio risk is computed privately)",
     "track_record": {

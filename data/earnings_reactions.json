@@ -1229,7 +1229,7 @@
         "surprise_pct": 3.87,
         "gap_pct": -7.2,
         "d1_pct": -6.22,
-        "d5_pct": -11.59,
+        "d5_pct": null,
         "d20_pct": null,
         "smh_d1_pct": 0.5
       }
