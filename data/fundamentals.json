@@ -186,7 +186,7 @@
     "debt_to_equity": 27.78,
     "beta": 2.396,
     "analyst_target_mean": 254.8569,
-    "analyst_rec_mean_1buy_5sell": 1.4048,
+    "analyst_rec_mean_1buy_5sell": null,
     "n_analysts": 38,
     "eps_fy0_rev_30d_pct": 2.84,
     "eps_fy0_rev_90d_pct": 3.01,
