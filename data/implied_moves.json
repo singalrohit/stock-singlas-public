@@ -3,8 +3,8 @@
     "earnings_et": "2027-01-14 08:00",
     "expiry": "2027-01-15",
     "strike": 340.0,
-    "price": 340.585,
-    "implied_move_pct": 7.57,
-    "atm_iv_pct": 44.4
+    "price": 340.85,
+    "implied_move_pct": 7.61,
+    "atm_iv_pct": 44.7
   }
 }
