@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-30T01:54:38+00:00",
+  "generated_utc": "2026-12-30T02:21:50+00:00",
   "universe_size": 144,
   "scored": 144,
   "method": "Two stages. momentum_score 0-100: 30% 12-1 momentum, 20% 6m return, 15% 3m relative strength vs SPY, 20% trend, 15% closeness to 52w high. The 40 best are enriched with fundamentals; composite_score = 40% momentum + 30% quality (margins, ROE, FCF, leverage, growth, revisions) + 20% EPS revisions (next FY, 30d) + 10% valuation (forward P/E). passes_quality_bar = quality>=70, FCF>0, revisions not falling, trend intact, market cap >= 10bn. Still verify news and earnings before any buy.",
@@ -989,7 +989,7 @@
       "industry": "Oil & Gas Integrated",
       "market_cap_bn": 664.3,
       "forward_pe": 13.3733,
-      "trailing_pe": 16.8746,
+      "trailing_pe": 16.7531,
       "peg": null,
       "ev_to_ebitda": 8.89,
       "revenue_growth_pct": 32.6,
