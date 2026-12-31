@@ -830,8 +830,8 @@
       "pct_up_d1": 40.0,
       "beat_rate_pct": 80.0,
       "up_d1_after_beat_pct": 50.0,
-      "fade_rate_pct": 35.0,
-      "avg_d20_after_up_d1_pct": 12.15,
+      "fade_rate_pct": 37.0,
+      "avg_d20_after_up_d1_pct": 13.57,
       "avg_d20_after_down_d1_pct": -4.42
     },
     "events": [
@@ -1024,7 +1024,7 @@
         "gap_pct": -5.84,
         "d1_pct": 0.16,
         "d5_pct": -4.48,
-        "d20_pct": 2.26,
+        "d20_pct": null,
         "smh_d1_pct": -2.51
       }
     ]
