@@ -2,9 +2,9 @@
   "TSM": {
     "earnings_et": "2027-01-14 08:00",
     "expiry": "2027-01-15",
-    "strike": 335.0,
-    "price": 337.315,
-    "implied_move_pct": 7.87,
-    "atm_iv_pct": 45.5
+    "strike": 340.0,
+    "price": 338.6,
+    "implied_move_pct": 7.12,
+    "atm_iv_pct": 45.3
   }
 }
