@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2027-01-01T02:20:53+00:00",
+  "generated_utc": "2027-01-01T19:01:12+00:00",
   "note": "Earnings times come from Yahoo and can shift; confirm on the company IR page. Macro releases (CPI, jobs, PCE) are not listed here: check the BLS/BEA calendars.",
   "upcoming": [
     {
@@ -7,7 +7,7 @@
       "type": "earnings",
       "datetime_et": "2027-01-14 08:00",
       "timing": "BMO",
-      "eps_estimate": 5.16
+      "eps_estimate": 5.17
     },
     {
       "ticker": "STX",
