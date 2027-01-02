@@ -259,9 +259,9 @@
     "volume": 0,
     "high_52w": 40.03,
     "low_52w": 13.8,
-    "extended_price": 17.69,
-    "extended_time_et": "2026-12-31 16:15",
-    "extended_change_pct": 0.0
+    "extended_price": 17.68,
+    "extended_time_et": "2026-12-31 16:14",
+    "extended_change_pct": -0.06
   },
   "^TNX": {
     "as_of": "2026-12-31",
